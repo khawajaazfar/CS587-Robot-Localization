@@ -6,8 +6,6 @@
 __pycache__/
 *.pyc
 
-# Raw dataset
-data/raw/
 
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
